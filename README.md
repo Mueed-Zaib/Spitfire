@@ -1,2 +1,2 @@
 Spitfire
-[https://spitfiremq.netlify.app]
+[https://spitfirebymq.netlify.app]
